@@ -1,0 +1,3 @@
+/Users/vasilijpanfilov/Documents/practice01/build/CMakeFiles/app.dir
+/Users/vasilijpanfilov/Documents/practice01/build/CMakeFiles/edit_cache.dir
+/Users/vasilijpanfilov/Documents/practice01/build/CMakeFiles/rebuild_cache.dir
